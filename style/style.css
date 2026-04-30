@@ -1,0 +1,639 @@
+body{
+    width: 100%;
+}
+* {
+  margin: 0;
+  padding: 0;
+  font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif ;
+}
+/* hero section */
+.container { 
+    background-color: #FCFDFD;
+    width: 100%;
+    padding-top:80px;
+    padding-bottom: 80px;
+    
+}
+.son{
+    width: 55%;
+    margin-inline: auto;
+}
+.intro {
+    float: left;
+    width: 50%;
+}
+.trans{
+    font-size: 60px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+.details{
+    margin-bottom: 30px;
+    color: #555A65;
+    font-size: 18px;
+    font-weight: 400;
+}
+.start{
+    margin-right: 16px;
+    font-size: 18px ;
+    font-weight: 500;
+    background-color: black;
+    color: white;
+    /* padding: 16px 32px; */
+    width: 214px;
+    height: 64px;
+    border-radius: 10px;
+    border: 2px solid black;
+}
+.learn{
+    font-size: 18px ;
+    font-weight: 500;
+    background-color: white;
+    color: #364153;
+    /* padding: 16px 32px; */
+    width: 161px;
+    height: 64px;
+    border: 2px solid #D1D5DC;
+    border-radius: 10px;
+}
+.pic {
+    float: left;
+    width: 50%;
+    text-align: center;
+    padding-block: 29px ;
+}
+img{
+    width: 384px;
+    border-radius: 15px;
+}
+.clear-fix{
+    clear: both;
+}
+
+
+
+/* why choose fitcore gym section */
+
+/* part 1 */
+.why-choose-us {
+    background-color: white;
+    width: 100%;
+
+}
+.container1 {
+    width: 55% ;
+    margin: auto;
+
+}
+.title{
+    width: 75%;
+    text-align: center;
+    margin: auto ;
+}
+.title h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #161A37;
+    margin-bottom: 24px;
+}
+.title p {
+    font-size: 20px;
+    font-weight: 400;
+    color: #4B526F;
+}
+
+/* part 2 */
+.benefits-cards {
+    margin-block: 64px;
+}
+
+.card {
+    float: left;
+    width: 24.8%;
+    border-radius: 16px;
+    padding: 33px;
+    text-align: center;
+}
+.card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-block: 24px 16px;
+
+}
+.card p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #39405E;
+
+}
+.c1 {
+    background-color:#D1DCFC;
+    border: 1px solid #B6CEFD;
+}
+.c2 {
+    background-color:#C7EAE5;
+    border: 1px solid #A4F4CF;
+    margin-inline: 32px;
+}
+.c3 {
+    background-color:#F3E8FF;
+    border: 1px solid #E9D4FF;
+    padding-bottom:52px ;
+}
+ /* inner icons */
+  /* icon-1 */
+.icon1 {
+    width: 32px;
+    border: #1A5AFA 16px solid;
+    border-radius: 12px;
+    margin: auto;
+    background-color:#1A5AFA;
+}
+.micon1 {
+    border-radius: 8px;
+    border: white 16px solid;
+
+}
+/* icon-2 */
+.icon2 {
+    width: 32px;
+    border: #009966 16px solid;
+    border-radius: 12px;
+    margin: auto;
+    background-color:#009966;
+}
+.micon2 {
+    border-radius: 50%;
+    border: white 16px solid;
+
+}
+/* icon-3 */
+.icon3 {
+    width: 32px;
+    border: #9313F8 16px solid;
+    border-radius: 12px;
+    margin: auto;
+    background-color:#9313F8;
+}
+.micon3 {
+    border-radius: 8px;
+    border: white 16px solid;
+
+}
+
+                          /* part 3 */
+ /* picture section */
+
+ .more-benefits {
+    margin-bottom: 80px;
+ }
+
+.fbenefits {
+    width: 47.5%;
+   
+}   
+.image {
+    float: left;
+}  
+.image img {
+    width: 100%;
+}                 
+
+/* words section */
+.content {
+    float: right;
+}  
+.content h3 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 24px;
+    color: #161A37;
+}
+.pop {
+    border-left: #070412 4px solid;
+    margin-top: 16px;
+    padding-left:28px;
+}
+.pop h4 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #161A37;
+    margin-bottom: 8px;
+
+}
+.pop p {
+    font-size: 16px;
+    font-weight: 400;
+    color: #4B5778;
+}
+
+/* what our member section  */
+
+                       /* part 1 */
+
+.what-our-member {
+    background-color: #F9FAFB;
+    width: 100%;
+    padding-block: 80px;  
+
+}
+.container2 {
+    width: 55%;
+    margin: auto ;
+
+}
+.titles{
+    width: 100%;
+    margin-bottom: 64px;
+    text-align: center;
+}
+.titles h3{
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+.titles p{
+    font-size: 20px;
+    font-weight: 400;
+    color: #4A5565;
+
+}
+           /* part 2 */
+
+         
+.reviews {
+    width: 100%;
+    margin-bottom: 64px;
+
+}
+
+.review {
+    float: left;
+    width: 24.8%;
+    border-radius: 12px;
+    padding: 33px;
+}
+.rev1{
+    background-color: #EFF6FF ;
+    border: 1px solid #BEDBFF ;
+
+}
+
+.rev2{
+    background-color: #ECFDF5 ;
+    border:1px solid #A4F4CF;
+    margin-inline: 32px;
+
+}
+
+.rev3{
+    background-color: #FAF5FF ;
+    border:1px solid #E9D4FF ;
+
+}
+.conten{
+    width: 70%;
+    float: left;
+    margin-block: 6px;
+}
+
+.part1{
+    margin-bottom: 24px;
+}
+ .photo{
+    
+    width: 23.5%;
+    margin-right: 16px;
+    float: left;
+}
+.photo img{
+    width: 100%;
+    border-radius: 50%;
+
+    
+}
+
+.conten h4 {
+    font-size: 18px;
+    font-weight: 700;
+
+}
+.conten p {
+    font-size: 16px;
+    font-weight: 400;
+    color: #364153;
+}
+
+.part2 p {
+    color: #4A5565;
+}
+
+               /* part 3 */
+
+.statistics{
+    width: 90.5%;
+    padding: 49px;
+    background-color: #F1F5F9;
+    border: 1px solid #E2E8F0;
+    border-radius: 10;
+
+
+}
+.info{
+
+}
+.data{
+    float: left;
+    text-align: center;
+    margin-right: 32px;
+    width: 22.4%;
+}
+.data h4{
+    font-size: 36px;
+    font-weight: 700;
+    color: #000000;
+
+}
+
+.data p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #4A5565;
+}
+.d4{
+    margin-right: 0;
+}
+
+/* ready to start section */
+
+/* part 1 */
+
+.ready-to-start{
+    width: 100%;
+    padding-block: 80px;
+}
+.container3 {
+    width: 45%;
+    margin: auto;
+
+}
+.ready {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 48px
+}
+.ready h2 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+.ready p {
+    font-size: 20px;
+    font-weight: 400;
+    width: 78%;
+    margin: auto;
+    color: #4A5565;
+}
+
+ /* part 2 */
+
+.information {
+    padding: 48px;
+    background-color: #F9FAFB;
+    border-radius: 16px;
+    
+}
+
+/* names section */
+.name {
+    margin-bottom: 24px;
+}
+.first {
+    float: left;
+    width: 47.5%;
+}
+
+.last {
+    float: right;
+    width: 47.5%;
+}
+label {
+    font-size: 18px;
+    font-weight: 500;
+    color: #364153;
+    margin-bottom: 12px;
+    display: block;
+}
+
+input , select , textarea{
+    font-size: 18px;
+    font-weight: 400;
+}
+
+
+#first-name , #last-name {
+    padding: 16px 24px;
+    width: 90%;
+    border-radius: 8px;
+    background-color: #F9FAFB;
+    border: 1px solid #E5E7EB;
+    
+}
+
+/* email section */
+.email{
+    width: 100%;
+    margin-bottom: 12px;
+}
+#email {
+    padding: 16px 24px;
+    width: 95.4%;
+    border-radius: 8px;
+    background-color: #F9FAFB;
+    border: 1px solid #E5E7EB;
+}
+
+/* phone number section */
+.phone {
+    width: 100%;
+    margin-bottom: 12px;
+}
+#phone {
+    padding: 16px 24px;
+    width: 95.4%;
+    border-radius: 8px;
+    background-color: #F9FAFB;
+    border: 1px solid #E5E7EB;
+}
+
+/* Membership Type */
+.member {
+    width: 100%;
+    margin-bottom: 12px;
+}
+#member {
+    padding: 16px 24px;
+    width: 102%;
+    border-radius: 8px;
+    background-color: #F9FAFB;
+    border: 1px solid #E5E7EB;
+}
+
+/* Fitness Goals */
+.fitness {
+    width: 100%;
+    margin-bottom: 12px;
+}
+#fitness {
+    padding: 16px 24px;
+    width: 95.4%;
+    border-radius: 8px;
+    background-color: #F9FAFB;
+    border: 1px solid #E5E7EB;
+    resize: none;
+}
+
+/* button section */
+button {
+    padding: 16px 24px;
+    width: 102%;
+    border-radius: 8px;
+    background-color: black;
+    border: 1px black solid;
+    font-size: 20px;
+    font-weight: 500;
+    color: #F2EFFD;
+    margin-bottom: 24px;
+}
+.information p {
+    text-align: center;
+    font-size: 14px;
+    font-weight: 400;
+    color:#364153 ;
+}
+
+         /* footer section */
+
+.footer{
+    background-color: #101828;
+    padding-block: 80px;
+}
+.container4{
+    width: 55%;
+    margin: auto;
+}
+
+.topfooter {
+    margin-bottom: 48px;
+}
+
+.fitcore , .quicklinks , .contactinfo {
+    float: left;    
+}
+.fitcore{
+    width: 500px;
+    
+}
+.fitcore h3{
+    font-size: 30px;
+    font-weight: 700;
+    color: white;
+}
+
+.fitcore p{
+    font-size: 18px;
+    font-weight: 400;
+    color: #99A1AF;
+    margin-block: 16px 24px;
+}
+
+.links li {
+    float: left;
+}
+ul {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+    color: #99A1AF;
+}
+.insta {
+    margin-inline: 24px;
+}
+.quicklinks {
+    margin-inline: 32px ;
+    width: 160px;
+}
+.quicklinks h4 {
+    color: white;
+    margin-bottom: 16px;
+    font-size: 20px;
+    font-weight: 600;
+}
+.links-list {
+    margin-top: 15px;
+
+}
+.contactinfo h4{
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.adresspart{
+    margin-block: 16px 12px;
+}
+
+.adresspart p{
+    color: #99A1AF;
+}
+
+.phonepart{
+    margin-bottom: 12px;
+}
+
+.hourspart p {
+    color: #99A1AF ;
+    
+}
+
+h5{
+    margin-bottom: 5px;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+ /* bottom footer section */
+
+.bottomfooter{
+    border-top: 1px solid #364153;
+    padding-top: 30px;
+}
+
+ .bottomfooter p {
+    float: left;
+    color: #6A7282;
+ }
+ .bottomfooter ul {
+    float: right; 
+ }
+
+
+ .bottomfooter ul li {
+    float: left; 
+    
+ }
+
+
+ .bottomfooter ul li a { 
+    color: #6A7282;
+ }
+
+  .bob{
+    margin-inline: 24px;
+    
+  }
+
+
